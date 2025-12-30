@@ -1,0 +1,4 @@
+groq
+pandas
+google-colab
+numpy
